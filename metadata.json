@@ -1,0 +1,6 @@
+{
+  "name": "Virdel — Le futur du logiciel de construction",
+  "description": "Expérience éditoriale et architecturale interactive présentant la vision long terme de Virdel : relier la réalité physique du bâtiment aux opérations, au savoir constructif et à l'intelligence opérationnelle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
